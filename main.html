@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Nepal Football League</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+        }
+
+        header {
+            background-color: #123b70;
+            color: white;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo img {
+            width: 65px;
+        }
+
+        .logo h2 {
+            font-size: 19px;
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .banner {
+            background-color: #eeeeee;
+            padding: 45px ;
+            border-bottom: 4px solid #d62835;
+        }
+
+        .banner h1 {
+            color: #123b70;
+            font-size: 34px;
+        }
+
+        .banner p {
+            font-size: 16px;
+            line-height: 1.6;
+            max-width: 650px;
+        }
+
+        .container {
+            width: 86%;
+            margin: 35px auto;
+        }
+
+        h2 {
+            color: #123b70;
+            border-bottom: 2px solid #d62835;
+            padding-bottom: 10px;
+        }
+
+        .clubs {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .club {
+            border: 1px solid #dddddd;
+            padding: 15px;
+            background-color: #fafafa;
+        }
+
+        .club h3 {
+            margin: 0 0 8px;
+            color: #123b70;
+            font-size: 16px;
+        }
+
+        .club p {
+            margin: 0;
+            color: #666666;
+            font-size: 13px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #dddddd;
+            padding: 12px;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        th {
+            background-color: #123b70;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f5f5f5;
+        }
+
+        .notice {
+            background-color: #f5f5f5;
+            padding: 18px;
+            border-left: 4px solid #d62835;
+            line-height: 1.6;
+        }
+
+        footer {
+            background-color: #123b70;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 45px;
+            font-size: 13px;
+        }
+
+        footer a {
+            color: white;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .clubs {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .container {
+                width: 92%;
+            }
+
+            table {
+                font-size: 12px;
+            }
+
+            th, td {
+                padding: 8px;
+            }
+        }
+
+        @media (max-width: 450px) {
+            .clubs {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="https://nfl.com.np/img/brand/nfl-xtreme-lockup-white.webp" alt="NFL Logo">
+            <h2>Nepal Football League</h2>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#clubs">Clubs</a>
+            <a href="#standings">Standings</a>
+            <a href="#fixtures">Fixtures</a>
+        </nav>
+    </header>
+
+    <div class="banner" id="home">
+        <h1>Nepal Football League</h1>
+        <p>
+            Welcome to the Nepal Football League website.
+            Find information about participating clubs, league standings,
+            fixtures and results of football competitions in Nepal.
+        </p>
+        <p><strong>Upcoming season: 2027</strong></p>
+    </div>
+
+    <div class="container" id="clubs">
+        <h2>Participating Clubs</h2>
+
+        <div class="clubs">
+            <div class="club">
+                <h3>Kathmandu RayZrs FC</h3>
+                <p>Kathmandu</p>
+            </div>
+
+            <div class="club">
+                <h3>Lalitpur City FC</h3>
+                <p>Lalitpur</p>
+            </div>
+
+            <div class="club">
+                <h3>FC Chitwan</h3>
+                <p>Chitwan</p>
+            </div>
+
+            <div class="club">
+                <h3>Pokhara Thunders</h3>
+                <p>Pokhara</p>
+            </div>
+
+            <div class="club">
+                <h3>Butwal Lumbini FC</h3>
+                <p>Butwal</p>
+            </div>
+
+            <div class="club">
+                <h3>Dhangadhi FC</h3>
+                <p>Dhangadhi</p>
+            </div>
+
+            <div class="club">
+                <h3>Jhapa FC</h3>
+                <p>Jhapa</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="standings">
+        <h2>Previous Season Standings</h2>
+        <p>2025 Nepal Super League (NSL) historical table. This is not an NFL standings table.</p>
+
+        <table>
+            <tr>
+                <th>Position</th>
+                <th>Club</th>
+                <th>Played</th>
+                <th>Won</th>
+                <th>Points</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Lalitpur City FC</td>
+                <td>6</td>
+                <td>3</td>
+                <td>12</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Dhangadhi FC</td>
+                <td>6</td>
+                <td>3</td>
+                <td>11</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>FC Chitwan</td>
+                <td>6</td>
+                <td>3</td>
+                <td>10</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Pokhara Thunders</td>
+                <td>6</td>
+                <td>2</td>
+                <td>8</td>
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td>Kathmandu RayZrs FC</td>
+                <td>6</td>
+                <td>2</td>
+                <td>8</td>
+            </tr>
+
+            <tr>
+                <td>6</td>
+                <td>Jhapa FC</td>
+                <td>6</td>
+                <td>0</td>
+                <td>5</td>
+            </tr>
+
+            <tr>
+                <td>7</td>
+                <td>Butwal Lumbini FC</td>
+                <td>6</td>
+                <td>0</td>
+                <td>1</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="container" id="fixtures">
+        <h2>Fixtures and Results</h2>
+
+        <div class="notice">
+            Fixtures for the upcoming Nepal Football League season
+            will be published after the official announcement.
+        </div>
+    </div>
+
+    <footer>
+        <p>Nepal Football League Website Project</p>
+        <p>Official website: <a href="https://nfl.com.np/">nfl.com.np</a></p>
+        <p>made for fun</p>
+    </footer>
+
+</body>
+</html>
